@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080b18">
+<title>YourName | Community Portfolio</title>
+<style>
+:root{--bg:#080b18;--panel:#11162a;--panel2:#171d36;--line:#29314e;--purple:#a58aff;--text:#f3f3ff;--muted:#a6acc7;--green:#4de0a1}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 5%,#252052 0,transparent 35%),var(--bg);color:var(--text);font:16px/1.75 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+.wrap{width:min(1100px,92%);margin:auto}.nav{display:flex;align-items:center;justify-content:space-between;padding:22px 0;border-bottom:1px solid var(--line);gap:15px}.brand{font-weight:800;font-size:1.1rem;letter-spacing:-.04em}.brand span{color:var(--purple)}.nav a,.btn{color:var(--text);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:11px 20px;background:#0c1022;font-weight:650}
+.hero{padding:85px 0 55px}.eyebrow{color:var(--purple);font-weight:750;letter-spacing:.16em;text-transform:uppercase;font-size:.82rem}.hero h1{font-size:clamp(3.5rem,11vw,7rem);line-height:.98;letter-spacing:-.08em;margin:18px 0}.hero h1 span{color:var(--purple)}.role{font-size:clamp(1.15rem,3vw,1.7rem);font-weight:700;line-height:1.4}.intro{max-width:730px;color:var(--muted);font-size:1.1rem;margin:25px 0 30px}.buttons{display:flex;flex-wrap:wrap;gap:12px}.btn.primary{background:var(--purple);color:#101026;border-color:transparent}.hero-card{margin-top:50px;border:1px solid var(--line);border-radius:28px;background:linear-gradient(140deg,#171d39,#0f1428);padding:35px;min-height:260px;display:grid;place-items:center;text-align:center;overflow:hidden;position:relative}.orb{width:210px;height:210px;border:1px solid #55518c;border-radius:50%;display:grid;place-items:center;box-shadow:0 0 0 34px #171b33,0 0 0 35px #3a3766,0 0 0 70px #171b33,0 0 0 71px #34315b}.orb b{font-size:2.4rem;color:var(--purple);letter-spacing:-.07em}
+section{padding:70px 0}h2{font-size:clamp(2rem,5vw,3.3rem);line-height:1.12;letter-spacing:-.055em;margin:12px 0 18px}.muted{color:var(--muted)}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:30px}.stat,.card{border:1px solid var(--line);background:var(--panel);border-radius:24px;padding:25px}.stat strong{display:block;font-size:2.5rem;line-height:1.2}.stat span{color:var(--muted);font-size:.82rem;letter-spacing:.08em;font-weight:700}
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin:25px 0}.filter{cursor:pointer;color:var(--muted);border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:10px 18px;font:inherit}.filter.active{background:var(--purple);color:#111126;border-color:transparent}.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:15px}.card h3{margin:0;font-size:1.35rem}.tag{display:inline-block;color:var(--purple);font-weight:700;margin:12px 0}.status{float:right;color:var(--green);background:#12352e;padding:3px 12px;border-radius:999px;font-size:.75rem;font-weight:800}.chips{display:flex;flex-wrap:wrap;gap:12px;margin-top:25px}.chip{padding:12px 18px;border:1px solid var(--line);border-radius:14px;background:var(--panel);font-weight:650}
+.contact{background:linear-gradient(135deg,#191d3a,#101529);border:1px solid var(--line);border-radius:30px;padding:clamp(25px,6vw,55px)}footer{padding:35px 0 55px;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+@media(max-width:650px){.hero{padding-top:55px}.stats{grid-template-columns:1fr}.cards{grid-template-columns:1fr}.nav{padding:16px 0}.hero-card{padding:25px}.orb{transform:scale(.8)}section{padding:55px 0}}
+</style>
+</head>
+<body>
+<header class="wrap nav">
+  <div class="brand">LUFFY<span>094_</span> / PORTFOLIO</div>
+  <a href="#contact">Let's talk ↗</a>
+</header>
+<main class="wrap">
+  <section class="hero">
+    <div class="eyebrow">● Discord · Minecraft · Community</div>
+    <h1>Luffy<span>.</span></h1>
+    <div class="role">Discord & Minecraft Staff · Server Support</div>
+    <p class="intro">I have 3 months of Minecraft server experience with SpaceSMP and Strafe SMP. I help with Minecraft support, Discord tickets, and keeping the community organized.</p>
+    <div class="buttons"><a class="btn primary" href="#experience">Explore my experience ↘</a><a class="btn" href="#contact">Get in touch</a></div>
+    <div class="hero-card"><div class="orb"><b>YN</b></div></div>
+  </section>
+  <section>
+    <div class="eyebrow">The work, at a glance</div><h2>Communities. Teamwork. People.</h2>
+    <p class="muted">A quick overview of my community and server experience.</p>
+    <div class="stats">
+      <div class="stat"><strong>3</strong><span>MONTHS MC EXPERIENCE</span></div>
+      <div class="stat"><strong>2</strong><span>MINECRAFT SMPs</span></div>
+      <div class="stat"><strong>MC + DC</strong><span>SUPPORT & TICKETS</span></div>
+    </div>
+  </section>
+  <section id="experience">
+    <div class="eyebrow">Selected experience</div><h2>Communities I've worked with.</h2>
+    <p class="muted">My Minecraft experience includes these SMP communities.</p>
+    <div class="filters">
+      <button class="filter active" data-filter="all">All</button><button class="filter" data-filter="current">Current</button><button class="filter" data-filter="previous">Previous</button><button class="filter" data-filter="closed">Closed</button>
+    </div>
+    <div class="cards">
+      <article class="card" data-status="current"><span class="status">CURRENT</span><h3>SpaceSMP</h3><p class="muted">Minecraft SMP</p><div class="tag">Minecraft Staff Experience</div><p class="muted">3 months of experience supporting the Minecraft community and helping with server tasks.</p></article>
+      <article class="card" data-status="previous"><span class="status">PREVIOUS</span><h3>Strafe SMP</h3><p class="muted">Minecraft SMP</p><div class="tag">Minecraft Staff Experience</div><p class="muted">Experience with Minecraft support and helping players in the server community.</p></article>
+    </div>
+  </section>
+  <section>
+    <div class="eyebrow">My focus</div><h2>More than just moderation.</h2>
+    <p class="muted">My focus is Minecraft server support, Discord ticket handling, teamwork, and helping players with their issues.</p>
+    <div class="chips"><span class="chip">Minecraft Support</span><span class="chip">Discord Support</span><span class="chip">Staff Teamwork</span><span class="chip">Ticket Handling</span><span class="chip">Player Help</span><span class="chip">Community Management</span></div>
+  </section>
+  <section id="contact">
+    <div class="contact"><div class="eyebrow">Have a project in mind?</div><h2>Let's build something great together.</h2><p class="muted">Open to community projects, staff opportunities, and Discord/Minecraft collaborations.</p><div class="buttons"><a class="btn primary" href="https://discord.com/users/YOUR_USER_ID">Message me on Discord ↗</a><button class="btn" id="copy">Copy Discord username</button></div><p class="muted" id="copymsg">Discord: luffy094_</p></div>
+  </section>
+</main>
+<footer class="wrap"><span>© 2026 Luffy</span><span>Made for my community portfolio.</span></footer>
+<script>
+document.querySelectorAll('.filter').forEach(button=>button.addEventListener('click',()=>{
+ document.querySelectorAll('.filter').forEach(b=>b.classList.remove('active'));button.classList.add('active');
+ document.querySelectorAll('.card').forEach(card=>card.hidden=button.dataset.filter!=='all'&&card.dataset.status!==button.dataset.filter);
+}));
+document.getElementById('copy').addEventListener('click',async()=>{
+ const name='luffy094_';
+ try{await navigator.clipboard.writeText(name);document.getElementById('copymsg').textContent='Copied: '+name}
+ catch{document.getElementById('copymsg').textContent='Your Discord: '+name+' (copy manually)'}
+});
+</script>
+</body>
+</html>
